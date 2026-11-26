@@ -1,4 +1,4 @@
-# SOLID #1 – Single Responsibility Principle (SRP)
+# 📐 Estudo-SOLID-Principio-Responsabilidade-Unica-Java (SRP)
 
 Repositório educacional que ilustra o **Princípio da Responsabilidade Única (SRP)** através de um exemplo prático e comparável: um sistema de pedidos de e-commerce implementado de duas formas.
 

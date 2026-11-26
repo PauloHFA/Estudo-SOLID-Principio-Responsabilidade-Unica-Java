@@ -242,7 +242,7 @@ class PedidoAcceptanceTest {
         
         @Override public List<Item> getItens() {
             return original.getItens().stream()
-                    .map(BeforeItemAdapter::new)
+                    .<Item>map(BeforeItemAdapter::new)
                     .toList();
         }
         
@@ -361,7 +361,7 @@ class PedidoAcceptanceTest {
         
         @Override public List<Item> getItens() {
             return original.getItens().stream()
-                    .map(AfterItemAdapter::new)
+                    .<Item>map(AfterItemAdapter::new)
                     .toList();
         }
         
